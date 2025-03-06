@@ -196,6 +196,8 @@ export default class WordPressPostCreator {
             } catch (error) {
                 // console.error(`Error fetching/creating tag (${tag}):`, error.response?.data || error.message);
             }
+
+            
         }
 
         return tagIds;
